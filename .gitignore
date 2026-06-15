@@ -1,0 +1,14 @@
+.env
+__pycache__/
+*.pyc
+*.xlsx
+!site_params.xlsx
+*.jsonl
+generated_ops_dataset.jsonl
+failed_ops_dataset.jsonl
+clean_alarm_records.xlsx
+parsed_device_logs.xlsx
+quality_report.xlsx
+raw_device_logs.txt
+alarm_records.csv
+work_orders.csv
